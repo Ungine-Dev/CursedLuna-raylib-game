@@ -1,1 +1,0 @@
-time g++ -o main main.cpp -I ./Modules -L ./lib -lraylib -lssl -lcrypto -std=c++11 ; ./main
